@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__claude_ai_Figma__get_design_context",
+      "Bash(mkdir -p \"/home/tainaramar/ramar/claude testes/teste-garrafas/src/assets/figma\")",
+      "Bash(curl -s -o hero.png \"https://www.figma.com/api/mcp/asset/eae9635b-b1a1-4314-a8e2-a6c05c46bde2\")",
+      "Bash(curl -s -o video-thumb.png \"https://www.figma.com/api/mcp/asset/576e357b-d7cb-403d-b5bd-246d59616011\")",
+      "Bash(curl -s -o classificados.png \"https://www.figma.com/api/mcp/asset/86b7f4c9-d91c-4af9-a0aa-a8b4c8bb7e37\")",
+      "Bash(curl -s -o porque-bg.png \"https://www.figma.com/api/mcp/asset/68e8d2cb-393c-4c47-beff-f751498e88ca\")",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "mcp__claude_ai_Figma__get_screenshot",
+      "mcp__claude_ai_Figma__get_metadata"
+    ]
+  }
+}
